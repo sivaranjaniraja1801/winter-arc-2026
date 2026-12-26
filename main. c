@@ -1,0 +1,40 @@
+#include <stdio.h>
+
+int main()
+{
+    int marks[5], total = 0;
+    float average;
+    int i;
+
+    printf("STUDENT MARKS CALCULATOR\n");
+
+    for(i = 0; i < 5; i++)
+    {
+        printf("Enter mark for subject %d: ", i + 1);
+        scanf("%d", &marks[i]);
+
+        if(marks[i] < 0 || marks[i] > 100)
+        {
+            printf("Invalid mark! Enter 0 to 100.\n");
+            return 0;
+        }
+
+        total = total + marks[i];
+    }
+
+    average = total / 5.0;
+
+    printf("\nTotal Marks = %d", total);
+    printf("\nAverage = %.2f", average);
+
+    if(average >= 90)
+        printf("\nGrade = A");
+    else if(average >= 75)
+        printf("\nGrade = B");
+    else if(average >= 50)
+        printf("\nGrade = C");
+    else
+        printf("\nGrade = D");
+
+    return 0;
+}
