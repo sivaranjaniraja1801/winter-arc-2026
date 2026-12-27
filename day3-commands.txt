@@ -1,0 +1,12 @@
+DAY 3 - TERMINAL AND GIT COMMANDS
+
+1. pwd - Show current directory
+2. ls - List files and folders
+3. cd - Change directory
+4. mkdir - Create a folder
+5. touch - Create a file
+6. git init - Initialize Git
+7. git status - Check file status
+8. git add . - Add files
+9. git commit - Save changes
+10. git log - View commit history
