@@ -21,3 +21,13 @@ To calculate the total and average marks of students.
 Total Marks = 400
 Average = 80.00
 Grade = B
+
+## Day 7 Project: Student Grade Calculator
+
+New Concept: JavaScript Functions and Conditional Statements
+
+This project calculates students' total marks, average marks and grade based on three subject marks.
+
+Technology Used:
+- HTML
+- JavaScript
