@@ -1,14 +1,11 @@
 <html>
-<head>
-<title>Student Grade Calculator</title>
-</head>
 <body>
 
 <h2>Student Grade Calculator</h2>
 
-<input id="m1" placeholder="Subject 1 Marks">
-<input id="m2" placeholder="Subject 2 Marks">
-<input id="m3" placeholder="Subject 3 Marks">
+<input id="m1" placeholder="Subject 1">
+<input id="m2" placeholder="Subject 2">
+<input id="m3" placeholder="Subject 3">
 
 <button onclick="calculate()">Calculate</button>
 
@@ -23,8 +20,17 @@ let c = Number(document.getElementById("m3").value);
 let total = a + b + c;
 let avg = total / 3;
 
+let grade;
+
+if (avg >= 90) grade = "A";
+else if (avg >= 75) grade = "B";
+else if (avg >= 50) grade = "C";
+else grade = "D";
+
 document.getElementById("result").innerHTML =
-"Total: " + total + "<br>Average: " + avg;
+"Total: " + total +
+"<br>Average: " + avg +
+"<br>Grade: " + grade;
 }
 </script>
 
