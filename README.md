@@ -31,3 +31,4 @@ This project calculates students' total marks, average marks and grade based on 
 Technology Used:
 - HTML
 - JavaScript
+Project Status: Code uploaded to GitHub. Testing pending.
